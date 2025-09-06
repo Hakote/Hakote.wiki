@@ -1,5 +1,5 @@
 ## Home
-* [Welcome to Hakote](https://github.com/Hakote/Hakote/wiki/Hakote-Wiki)
+* [Welcome to Hakote](https://github.com/Hakote/Hakote/wiki)
 
 ## 기술 문서
 ### Rules
